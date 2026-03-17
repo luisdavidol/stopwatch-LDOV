@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch & Countdown</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Stopwatch & Countdown</h1>
+        
+        <div class="card-container">
+            <!-- Stopwatch Card -->
+            <div class="card">
+                <h2>Stopwatch</h2>
+                <div id="stopwatch-display" class="display">00:00:00.000</div>
+                <div class="controls">
+                    <button id="sw-start" class="btn btn-start">Start</button>
+                    <button id="sw-pause" class="btn btn-pause" disabled>Pause</button>
+                    <button id="sw-reset" class="btn btn-reset">Reset</button>
+                </div>
+            </div>
+
+            <!-- Countdown Card -->
+            <div class="card">
+                <h2>Countdown</h2>
+                <div class="inputs" id="cd-inputs">
+                    <input type="number" id="cd-hours" placeholder="HH" min="0" max="99">
+                    <input type="number" id="cd-mins" placeholder="MM" min="0" max="59">
+                    <input type="number" id="cd-secs" placeholder="SS" min="0" max="59">
+                </div>
+                <div id="countdown-display" class="display" style="display: none;">00:00:00</div>
+                <div class="controls">
+                    <button id="cd-start" class="btn btn-start">Start</button>
+                    <button id="cd-pause" class="btn btn-pause" disabled>Pause</button>
+                    <button id="cd-reset" class="btn btn-reset">Reset</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

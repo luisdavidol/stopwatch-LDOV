@@ -1,0 +1,115 @@
+:root {
+    --primary: #4a90e2;
+    --success: #47cf73;
+    --danger: #ff4d4d;
+    --dark: #333;
+    --light: #f4f7f6;
+    --bg: #e0e5ec;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg);
+    color: var(--dark);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    text-align: center;
+    width: 90%;
+    max-width: 800px;
+}
+
+h1 {
+    margin-bottom: 2rem;
+    color: #555;
+    text-shadow: 1px 1px 2px rgba(255,255,255,0.5);
+}
+
+.card-container {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #f0f4f8;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 9px 9px 16px rgba(163,177,198,0.6), 
+                -9px -9px 16px rgba(255,255,255, 0.5);
+    width: 320px;
+}
+
+.display {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background: #e6ebf1;
+    border-radius: 10px;
+    box-shadow: inset 5px 5px 10px #bec8d2, 
+                inset -5px -5px 10px #ffffff;
+}
+
+.inputs {
+    margin: 1.5rem 0;
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.inputs input {
+    width: 60px;
+    padding: 0.5rem;
+    border: none;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 1rem;
+    box-shadow: inset 2px 2px 5px #bec8d2, 
+                inset -2px -2px 5px #ffffff;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.btn {
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.1s, box-shadow 0.1s;
+    box-shadow: 4px 4px 8px #bec8d2, 
+                -4px -4px 8px #ffffff;
+}
+
+.btn:active {
+    box-shadow: inset 2px 2px 5px #bec8d2, 
+                inset -2px -2px 5px #ffffff;
+    transform: scale(0.98);
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.btn-start { background-color: var(--success); color: white; }
+.btn-pause { background-color: #f0ad4e; color: white; }
+.btn-reset { background-color: var(--danger); color: white; }
